@@ -1,0 +1,12 @@
+# Local state
+.config/
+
+# Shell/editor noise
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test artifacts
+/tmp/
+coverage/
